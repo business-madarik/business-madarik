@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>مدارك الأعمال | Business Madarik</title>
+<meta name="description" content="وكالة مدارك الأعمال لتصميم الشعارات والهويات البصرية. تصميم احترافي للشركات والمتاجر ورواد الأعمال.">
+
+<style>
+/* ---------------- GLOBAL STYLE ---------------- */
+body {
+  font-family: "Tahoma", Arial, sans-serif;
+  margin: 0;
+  background: #ffffff;
+  color: #1a1a1a;
+  line-height: 1.8;
+}
+h1, h2, h3 {
+  margin: 0;
+}
+a { text-decoration: none; }
+
+/* ---------------- HEADER ---------------- */
+header {
+  background: #091f5b;
+  color: white;
+  padding: 25px 20px;
+  text-align: center;
+}
+nav {
+  margin-top: 15px;
+}
+nav a {
+  color: #bcd4ff;
+  margin: 0 12px;
+  font-size: 17px;
+  font-weight: bold;
+}
+nav a:hover {
+  color: white;
+  text-decoration: underline;
+}
+
+/* ---------------- HERO ---------------- */
+.hero {
+  background: linear-gradient(to bottom, #eaf1ff, #ffffff);
+  padding: 90px 20px;
+  text-align: center;
+}
+.hero h2 {
+  font-size: 40px;
+  color: #0a2472;
+  font-weight: bold;
+}
+.hero p {
+  font-size: 20px;
+  color: #444;
+  max-width: 800px;
+  margin: 20px auto;
+}
+.button {
+  display: inline-block;
+  background: #0a2472;
+  color: white;
+  padding: 14px 30px;
+  border-radius: 10px;
+  margin-top: 30px;
+  font-size: 18px;
+  transition: all 0.3s ease;
+}
+.button:hover {
+  background: #0e2f9b;
+  transform: scale(1.05);
+}
+
+/* ---------------- SECTION ---------------- */
+section {
+  padding: 60px 20px;
+  text-align: center;
+}
+section h2 {
+  color: #0a2472;
+  font-size: 32px;
+  margin-bottom: 15px;
+}
+section p.description {
+  max-width: 900px;
+  margin: auto;
+  color: #555;
+}
+
+/* ---------------- SERVICES ---------------- */
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 25px;
+  justify-content: center;
+  margin-top: 35px;
+}
+.card {
+  width: 300px;
+  background: white;
+  border-radius: 14px;
+  border: 1px solid #d5d5d5;
+  padding: 25px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+  transition: all 0.3s ease;
+}
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+.card h3 {
+  color: #0a2472;
+  font-size: 22px;
+}
+
+/* ---------------- CASE STUDIES ---------------- */
+.study {
+  max-width: 1000px;
+  margin: 40px auto;
+  border-radius: 15px;
+  overflow: hidden;
+  border: 1px solid #dcdcdc;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.05);
+}
+.study img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+}
+.study .content {
+  padding: 25px;
+  text-align: right;
+}
+.study .content h3 {
+  color: #0a2472;
+  margin-bottom: 10px;
+}
+
+/* ---------------- TESTIMONIALS ---------------- */
+.testimonial {
+  width: 300px;
+  background: #f8faff;
+  border-radius: 14px;
+  padding: 20px;
+  border: 1px solid #ddd;
+  transition: all 0.3s ease;
+}
+.testimonial:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+.testimonial p {
+  font-style: italic;
+}
+
+/* ---------------- PRICING ---------------- */
+.pricing-box {
+  max-width: 600px;
+  margin: auto;
+  background: white;
+  padding: 30px;
+  border-radius: 18px;
+  border-top: 6px solid #0a2472;
+  box-shadow: 0 4px 18px rgba(0,0,0,0.08);
+}
+.pricing-box p {
+  font-size: 20px;
+  color: #333;
+}
+
+/* ---------------- FAQ ---------------- */
+.faq p {
+  max-width: 700px;
+  text-align: right;
+  margin: 15px auto;
+  background: #eef3ff;
+  padding: 15px;
+  border-radius: 10px;
+  border-right: 4px solid #0a2472;
+}
+
+/* ---------------- CONTACT ---------------- */
+.contact {
+  background: #0a2472;
+  color: white;
+  padding: 60px 20px;
+}
+.contact a {
+  color: #cde0ff;
+  font-weight: bold;
+}
+.contact a:hover {
+  color: white;
+}
+
+/* ---------------- FOOTER ---------------- */
+footer {
+  background: #001133;
+  color: #ccc;
+  padding: 20px;
+  text-align: center;
+}
+
+/* ---------------- RESPONSIVE ---------------- */
+@media (max-width: 768px) {
+  .cards {
+    flex-direction: column;
+    align-items: center;
+  }
+  .hero h2 { font-size: 28px; }
+  .hero p { font-size: 16px; }
+}
+</style>
+</head>
+
+<body>
+<header>
+  <h1>مدارك الأعمال | Business Madarik</h1>
+  <nav>
+    <a href="#about">من نحن</a>
+    <a href="#services">خدماتنا</a>
+    <a href="#portfolio">أعمالنا</a>
+    <a href="#testimonials">آراء العملاء</a>
+    <a href="#pricing">الأسعار</a>
+    <a href="#faq">الأسئلة الشائعة</a>
+    <a href="#payment">طرق الدفع</a>
+    <a href="#contact">تواصل</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h2>نُبدع شعارات تُلهم العلامات التجارية</h2>
+  <p>نصنع الهويات البصرية والشعارات الاحترافية التي تمنح مشروعك شخصية قوية وجاذبية عالية.</p>
+  <a class="button" href="#contact">اطلب تصميم شعار الآن</a>
+</section>
+
+<section id="about">
+  <h2>من نحن</h2>
+  <p class="description">
+    نحن وكالة تصميم متخصصة في بناء وتطوير الهويات البصرية  
+    بخبرة واسعة في تصميم الشعارات والهوية التجارية وتطوير العلامات التجارية.
+  </p>
+</section>
+
+<section id="services" style="background:#f3f6ff;">
+  <h2>خدماتنا</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>تصميم الشعارات</h3>
+      <p>شعارات احترافية فريدة تعبر عن هوية مشروعك.</p>
+    </div>
+    <div class="card">
+      <h3>الهوية البصرية</h3>
+      <p>بناء هوية كاملة تشمل الألوان والخطوط والاستخدامات.</p>
+    </div>
+    <div class="card">
+      <h3>تطوير العلامة</h3>
+      <p>تحسين وتطوير العلامة التجارية لرفع قيمتها السوقية.</p>
+    </div>
+  </div>
+</section>
+
+<section id="portfolio">
+  <h2>دراسات الحالة</h2>
+  <div class="study">
+    <img src="https://via.placeholder.com/900x300?text=Logo+Case+Study+1" alt="شعار الفخامة">
+    <div class="content">
+      <h3>شعار الفخامة</h3>
+      <p><strong>التحدي:</strong> تصميم شعار فخم لعلامة راقية.</p>
+      <p><strong>الحل:</strong> تطوير تصميم ذهبي متوازن.</p>
+      <p><strong>النتيجة:</strong> هوية راقية تعزز حضور العلامة.</p>
+    </div>
+  </div>
+
+  <div class="study">
+    <img src="https://via.placeholder.com/900x300?text=Logo+Case+Study+2" alt="هوية متجر إلكتروني">
+    <div class="content">
+      <h3>هوية متجر إلكتروني</h3>
+      <p><strong>التحدي:</strong> علامة تحتاج ثقة قوية.</p>
+      <p><strong>الحل:</strong> تصميم ألوان قوية وخط احترافي.</p>
+      <p><strong>النتيجة:</strong> زيادة تفاعل العملاء.</p>
+    </div>
+  </div>
+</section>
+
+<section id="testimonials" style="background:#f3f6ff;">
+  <h2>آراء العملاء</h2>
+  <div class="cards">
+    <div class="testimonial">
+      <p>"احترافية عالية ودقة في العمل. كانت تجربة ممتازة."</p>
+      <strong>أحمد العتيبي</strong>
+    </div>
+    <div class="testimonial">
+      <p>"سريعة في التنفيذ وجودة عالية جدًا. شكرًا على الإبداع."</p>
+      <strong>سارة خالد</strong>
+    </div>
+    <div class="testimonial">
+      <p>"فهم للمتطلبات وتنفيذ أكثر مما توقعت."</p>
+      <strong>فهد الدوسري</strong>
+    </div>
+  </div>
+</section>
+
+<section id="pricing">
+  <h2>الأسعار</h2>
+  <div class="pricing-box">
+    <p><strong>الأسعار عبر التواصل المباشر</strong></p>
+    <p>نقدم باقات تناسب الشركات والمتاجر ورواد الأعمال.</p>
+  </div>
+</section>
+
+<section id="faq" style="background:#f3f6ff;">
+  <h2>الأسئلة الشائعة</h2>
+  <div class="faq">
+    <p><strong>ما طريقة الدفع؟</strong> التحويل البنكي أو الدفع الإلكتروني.</p>
+    <p><strong>كم مدة التنفيذ؟</strong> عادة بين 24 و72 ساعة حسب الطلب.</p>
+    <p><strong>كيف يتم التسليم؟</strong> تسليم الملفات بصيغ PNG وPDF.</p>
+  </div>
+</section>
+
+<section id="payment">
+  <h2>طرق الدفع</h2>
+  <div class="faq">
+    <p><strong>Visa / MasterCard</strong> — دفع عبر رابط آمن.</p>
+    <p><strong>تحويل بنكي</strong> — يتم إرسال البيانات عند التواصل.</p>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <h2>تواصل معنا</h2>
+  <p>📧 البريد الإلكتروني: businessmadarik@gmail.com</p>
+  <p><a href="https://www.facebook.com/share/17afiWQ9VQ/">صفحة فيسبوك المتجر</a></p>
+  <p>🌐 www.madarekalamal.com</p>
+</section>
+
+<footer>
+  © 2025 مدارك الأعمال | Business Insights
+</footer>
+
+</body>
+</html>
